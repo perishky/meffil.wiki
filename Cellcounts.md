@@ -6,7 +6,7 @@ meffil.list.cell.type.references()
 qc.objects <- meffil.qc(samplesheet, cell.type.reference="blood gse35069 complete", verbose=TRUE)
 save(qc.objects,file="qc.objects.Robj")
 ```
-###Extraction of cell counts form qc.objects
+###Extraction of cell counts from qc.objects
    ```r
    cc<-t(sapply(qc.objects, function(obj) obj$cell.counts$counts))
    cc<-data.frame(IID=row.names(cc),cc)
