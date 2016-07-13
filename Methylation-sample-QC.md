@@ -4,7 +4,7 @@ We have developed an R package called [meffil](https://github.com/perishky/meffi
 packageVersion("meffil")
 ``` 
 
-It is using parallelization and reads `.idat` files directly. It is therefore much faster than `minfi` and uses much less memory. Please email [josine.min@bristol.ac.uk](josine.min@bristol.ac.uk) or [g.hemani@bristol.ac.uk](g.hemani@bristol.ac.uk) if you have any questions.
+It is using parallelization and reads `.idat` files directly. It is therefore much faster than `minfi` and uses much less memory. 
 
 ### Installation
 
