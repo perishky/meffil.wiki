@@ -1,0 +1,18 @@
+### Installation
+
+Install the `meffil` R package for the first time. On the command line:
+
+```r
+source("http://bioconductor.org/biocLite.R")
+biocLite("illuminaio")
+biocLite("limma")
+biocLite("IlluminaHumanMethylation450kmanifest")
+biocLite("IlluminaHumanMethylation450kanno.ilmn12.hg19")
+biocLite("CopyNumber450kData")
+biocLite("DNAcopy")
+install.packages("markdown")
+install.packages("knitr")
+install.packages("devtools")
+library(devtools)
+install_github("perishky/meffil")
+```
