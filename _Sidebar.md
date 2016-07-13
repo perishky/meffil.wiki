@@ -3,6 +3,5 @@
 2. [Normalise QC'd samples](Methylation normalisation)
 3. [Extract structural variants](Structural variants)
 4. [Estimate cellcounts](Cell counts)
-
-
+5. [Running EWAS](EWAS)
 
