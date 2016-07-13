@@ -10,17 +10,10 @@ See [here](http://www.ncbi.nlm.nih.gov/pubmed/21471010/) for a link to the isva 
 
 ###Running EWAS
 ```r
-load(beta_file)
+load(beta_file) #methylation betas: CpGs in rows, samples in cols
+covs <- read.table(covs_file, he=T, stringsAsFactors=FALSE) #covariate file: samples in rows, covs in cols
+phen <- read.table(phen_file, he=T, stringsAsFactors=FALSE) #phenotype file: samples in rows, phenotypes in cols 
 
-    keep_ids <- subset(covs, Age_numeric >= min_age & Age_numeric < max_age)$IID
-
-	phen <- subset(phen, IID %in% colnames(norm.beta) & IID %in% keep_ids, select=phen_name)
-	if(sum(!is.na(phen[[phen_name]])) < 10)
-	{
-		message("There are fewer than 10 individuals remaining. Stopping the analysis.")
-		q()
-	}
-    
     phen<-na.omit(phen)
 
 	norm.beta <- norm.beta[, colnames(norm.beta) %in% rownames(phen)]
@@ -28,10 +21,9 @@ load(beta_file)
 	stopifnot(all(rownames(phen) == colnames(norm.beta)))
     
     covs <- covs[match(colnames(norm.beta), rownames(covs)), , drop=FALSE]
-	covs<-covs[,which(colnames(covs)%in%c("IID")==F)]
+	covs<-covs[,which(colnames(covs)%in%c("ID")==F)] #ID = sample identifier
     
-    message("\nPerforming EWAS for ", phen_name)
-    ewas.ret <- meffil.ewas(norm.beta, variable=phen[,1], covariates=covs,winsorize.pct = NA,most.variable = min(nrow(norm.beta), 20000))
+    ewas.ret <- meffil.ewas(norm.beta, variable=phen[,1], covariates=covs,winsorize.pct = NA,most.variable = min(nrow(norm.beta), 20000)) #20,000 most variable probes are used to estimate isva factor
     ewas.parameters <- meffil.ewas.parameters(sig.threshold=1e-7, max.plots=100,qq.inflation.method="regression",model="isva1")
 
     ewas.summary<-meffil.ewas.summary(ewas.ret,norm.beta,parameters=ewas.parameters)                              
