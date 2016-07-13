@@ -1,4 +1,4 @@
-The scripts are using four different models to run EWAS implemented in `meffil`:
+Meffil has four different EWAS models implemented:
 
 1. none=no covariates
 2. all=user covariates
