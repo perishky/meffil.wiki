@@ -10,8 +10,9 @@ packageVersion("meffil")
 
 Meffil has been optimised for speed and memory, and instructions on how to do this can be found here:
 
-1. [Perform sample QC](Methylation sample QC)
-2. [Normalise QC'd samples](Methylation normalisation)
-3. [Structural variant data](Structural variants)
-4. [Estimate cellcounts] (Cellcounts)
-5. [Running EWAS] (EWAS)
+1. [Installation]
+2. [Perform sample QC](Methylation sample QC)
+3. [Normalise QC'd samples](Methylation normalisation)
+4. [Structural variant data](Structural variants)
+5. [Estimate cellcounts] (Cellcounts)
+6. [Running EWAS] (EWAS)
