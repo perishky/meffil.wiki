@@ -13,4 +13,5 @@ Meffil has been optimised for speed and memory, and instructions on how to do th
 1. [Perform sample QC](Methylation sample QC)
 2. [Normalise QC'd samples](Methylation normalisation)
 3. [Structural variant data](Structural variants)
+4. [estimate and extract cellcounts] (Cellcoounts)
 
