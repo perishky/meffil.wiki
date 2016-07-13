@@ -1,6 +1,6 @@
-### Meffil protocols
+### Meffil manuals
 
-Ideally, we would prefer it if you normalise and QC your data using the [meffil](https://github.com/perishky/meffil) package. **Please make sure you have installed version 1.0.0 or higher.** You can check the version like this:
+**Please make sure you have installed version 1.0.0 or higher.** You can check the version like this:
 
 ```
 packageVersion("meffil")
