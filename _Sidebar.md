@@ -5,4 +5,5 @@
 3. [Extract structural variants](Structural variants)
 4. [Estimate cellcounts](Cell counts)
 5. [Running EWAS](EWAS)
+6. [Extract CpG annotations](Annotations)
 
