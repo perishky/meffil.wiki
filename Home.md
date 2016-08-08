@@ -15,4 +15,5 @@ Meffil has been optimised for speed and memory, and instructions on how to do th
 3. [Normalise QC'd samples](Methylation normalisation)
 4. [Structural variant data](Structural variants)
 5. [Estimate cellcounts] (Cellcounts)
+6. [Extract CpG annotations](CpG Annotations)
 6. [Running EWAS] (EWAS)
