@@ -6,4 +6,7 @@
 4. [Estimate cellcounts](Cell counts)
 5. [Running EWAS](EWAS)
 6. [Extract CpG annotations](Annotations)
+8. [Extract detection pvalues](Detection pvalues)
+9. [Extract methylated and unmethylated intensities](raw intensities)
+
 
