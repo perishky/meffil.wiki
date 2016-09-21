@@ -1,6 +1,6 @@
-This page will show you how to use `R/meffil` for normalisation and post-normalisation QC after you following the [sample QC](Methylation-sample-QC)
+This page will show you how to use `R/meffil` for functional normalisation and post-normalisation QC after you following the [sample QC](Methylation-sample-QC)
 
-[Meffil](https://github.com/perishky/meffil) performs normalization and post normalization QC for data measured with Illumina 450k arrays. It uses multi-threading and reads `idat` files directly to maximise speed and minimise memory use. It is therefore much faster than minfi. **Please make sure you have installed version 1.0.0 or higher.** You can check the version like this:
+[Meffil](https://github.com/perishky/meffil) performs functional normalization and post normalization QC for data measured with Illumina 450k arrays. It uses multi-threading and reads `idat` files directly to maximise speed and minimise memory use. It is therefore much faster than minfi. **Please make sure you have installed version 1.0.0 or higher.** You can check the version like this:
 
 ```
 packageVersion("meffil")
@@ -47,9 +47,9 @@ Set the number of PCs to use going forward, e.g. to use 10 PCs:
 pc <- 10
 ```
 
-### Perform quantile normalisation
+### Perform functional normalisation
 
-And now perform quantile normalization. Bad CpGs due to poor detection scores which we identified in the `qc.summary` are also removed.
+And now perform functional normalization. Bad CpGs due to poor detection scores which we identified in the `qc.summary` are also removed.
 
 ```r
 norm.objects <- meffil.normalize.quantiles(qc.objects, number.pcs=pc)
