@@ -2,8 +2,8 @@ Meffil has annotations implemented for the 450 and EPIC arrays. The positions ar
 
 ```
 meffil.list.featuresets()
-[1] "450k"   "common" “epic"
-y<-meffil.get.features("epic”)
+[1] "450k"   "common" "epic"
+y<-meffil.get.features("epic")
 
 head(y)
   type      target       name chromosome  position meth.dye
