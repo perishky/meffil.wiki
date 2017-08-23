@@ -16,5 +16,5 @@ save(qc.objects,file="qc.objects.Robj")
 
 ```r
 cellcounts<-meffil.estimate.cell.counts.from.betas(norm.beta,cell.type.reference=cellcountref,verbose=T)
-cellcounts<-data.frame(IID=row.names(cellcounts),cell counts)
+cellcounts<-data.frame(IID=row.names(cellcounts),cellcounts)
 ```
