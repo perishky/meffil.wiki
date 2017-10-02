@@ -8,5 +8,5 @@
 6. [Extract CpG annotations](CpG-annotations)
 8. [Extract detection pvalues](Detection-pvalues)
 9. [Extract methylated and unmethylated intensities](raw-intensities)
-
+10. [Citation](Citation)
 
