@@ -19,7 +19,7 @@ norm.objects_1 <- norm.objects[names(norm.objects) %in% names(qc.objects_1)]
 save(norm.objects_1, file="norm.objects_1.RData")
 
 norm.beta_1 <- meffil.normalize.samples(norm.objects_1, cpglist.remove=qc.summary_1$bad.cpgs$name)
-save(norm.beta_1,file="../data/ProcessedData_1st_2nd_batch/norm.beta_1.RData")
+save(norm.beta_1,file="norm.beta_1.RData")
 
 # second dataset
 norm.objects_2=norm.objects[names(norm.objects) %in% names(qc.objects_2)]
