@@ -7,6 +7,7 @@ Then:
 ```
 y <- meffil.plot.pc.fit(c(qc.objects_1,qc.objects_2))
 ggsave(y$plot,filename="pc.fit.combined.pdf",height=6,width=6)
+
 #check pc.fit.combined.pdf to determine number of pcs.
 
 pc <- 10 
