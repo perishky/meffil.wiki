@@ -56,6 +56,9 @@ load("norm-objects-2.rda")
 beta2 <- meffil.normalize.samples(norm.objects1, ...) ## fill in remaining arguments as appropriate for dataset 2
 ```
 
-The normalized methylation levels now in `beta1` and `beta2` are exactly the same as if 
+*Important*:
+1. The normalized methylation levels now in `beta1` and `beta2` are exactly the same as if 
 datasets 1 and 2 had been located on a single server and been normalized together as a single
-dataset. 
+dataset.
+2. This procedure does not need to be limited to two datasets. The same approach could be applied 
+to any number. 
