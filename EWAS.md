@@ -22,9 +22,11 @@ phen <- phen[match(colnames(norm.beta), rownames(phen)), , drop=FALSE]
 stopifnot(all(rownames(phen) == colnames(norm.beta)))
     
 covs <- covs[match(colnames(norm.beta), rownames(covs)), , drop=FALSE]
-covs<-covs[,which(colnames(covs)%in%c("ID")==F)] #ID = sample identifier
+covs<-covs[,which(colnames(covs) %in% c("ID")==F)] #ID = sample identifier
     
-ewas.ret <- meffil.ewas(norm.beta, variable=phen[,1], covariates=covs,winsorize.pct = NA,most.variable = min(nrow(norm.beta), 20000)) #20,000 most variable probes are used to estimate isva factor
+ewas.ret <- meffil.ewas(norm.beta, variable=phen[,1], covariates=covs, 
+                        winsorize.pct = NA, 
+                        most.variable = min(nrow(norm.beta), 20000)) ## number most variable probes for ISVA
 
 ewas.parameters <- meffil.ewas.parameters(sig.threshold=1e-7, max.plots=100, qq.inflation.method="regression", model="isva1")
 
