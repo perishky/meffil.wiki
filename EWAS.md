@@ -1,4 +1,5 @@
-###Models
+### Four regression models
+
 Meffil has four different EWAS models implemented:
 
 1. none=no covariates
@@ -8,7 +9,7 @@ Meffil has four different EWAS models implemented:
 
 See [here](http://www.ncbi.nlm.nih.gov/pubmed/21471010/) for a link to the isva paper.
 
-###Running EWAS
+### Running EWAS
 ```r
 load(beta_file) #methylation betas: CpGs in rows, samples in cols
 covs <- read.table(covs_file, he=T, stringsAsFactors=FALSE) #covariate file: samples in rows, covs in cols
