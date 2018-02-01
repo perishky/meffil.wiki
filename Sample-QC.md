@@ -1,6 +1,6 @@
 We have developed an R package called [meffil](https://github.com/perishky/meffil) to perform QC for data measured with Illumina 450k arrays. **Please make sure you have installed version 1.0.0 or higher.** You can check the version like this:
 
-```
+```r
 packageVersion("meffil")
 ``` 
 
