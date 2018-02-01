@@ -2,7 +2,7 @@ To generate copy number variants from Ilumina 450k methylation arrays you will n
 
 
 To install in R:
-```
+```r
 source("http://bioconductor.org/biocLite.R")
 biocLite("illuminaio")
 biocLite("limma")
@@ -17,13 +17,13 @@ library(devtools)
 install_github("perishky/meffil")
 ```
 Load meffil and set how many cores to use for parallelization
-```
+```r
 library(meffil)
 options(mc.cores=16)
 ```
 Generate a samplesheet with your samples. The samplesheet can be generated automatically from the idat basenames by giving the directory with idat files or it can be done manually. It should contain at least the following necessary columns: `Sample Name`, `Sex` (possible values `M`, `F` or `NA`) and `Basename`. It tries to parse the basenames to guess if the Sentrix plate and positions are present. 
 
-```
+```r
 samplesheet <- meffil.create.samplesheet("/path/to/idat/files")
 ```
 
@@ -31,7 +31,7 @@ At this point please ensure that the `Sample_Name` column contains the actual sa
 
 Obtain the control samples:
 
-```
+```r
 library(CopyNumber450kData)
 data(RGcontrolSetEx)
 controls <- meffil.add.copynumber450k.references()
@@ -39,19 +39,19 @@ controls <- meffil.add.copynumber450k.references()
 
 Now estimate the CNVs:
 
-```
+```r
 cnv_values <- meffil.calculate.cnv(samplesheet, cnv.reference="copynumber450k", verbose=T)
 ```
 
 A matrix of genetic copy number variation at each probe can now be generated:
 
-```
+```r
 cnv <- meffil.cnv.matrix(cnv_values)
 ```
 
 Please save this object to the `godmc/input_data` folder:
 
-```
+```r
 save(cnv, file="/path/to/godmc/input_data/cnv.RData")
 ```
 and make sure that the object name that you are saving is `cnv`, as this is the name that the pipeline will be expecting. For ARIES comprising 5469 samples, it took 30 hrs to extract cnvs using 6 cores. It takes about 30seconds for each sample.
