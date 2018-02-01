@@ -1,5 +1,3 @@
-### Installation
-
 Install the `meffil` R package for the first time. On the command line:
 
 ```r
