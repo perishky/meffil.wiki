@@ -114,7 +114,7 @@ This creates the file `normalization-report.html` in the current work directory.
 
 For ARIES, we found one slide significantly associated with several PCs. We removed this slide from the normalization matrix. The associations could also inform you which batch variables you should include in your downstream methQTL analysis.
 
-###Extraction of cell counts
+### Extraction of cell counts
 
 ```r
 cc<-t(sapply(qc.objects, function(obj) obj$cell.counts$counts))
