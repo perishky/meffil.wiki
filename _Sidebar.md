@@ -2,7 +2,7 @@
 1. [Installation](Installation)
 2. [Perform sample QC](Methylation-sample-QC)
 3. [Normalise QC'd samples](Methylation-normalisation)
-4. [Normalise two datasets together](Merge-datasets)
+4. [Normalising separate datasets](Merge-datasets)
 5. [Extract structural variants](Structural-variants)
 6. [Estimate cellcounts](Cellcounts)
 7. [Running EWAS](EWAS)
