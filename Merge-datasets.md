@@ -1,33 +1,61 @@
-Assuming that you've got QC objects from each dataset you could normalize them together like this:
+The first step is to obtain QC objects from each dataset. We'll assume that 
+each dataset is located on different compute servers so QC for each dataset
+is being completed on separate servers.
+
+QC for dataset 1 is performed as [Perform sample QC](previously described for a single dataset).
+This includes creating a samplesheet and then generating QC objects, cell count estimates and QC summaries 
+and reports.
+Below we just show the step where QC objects are created and then saved to an RData file.
 ```
-qc.objects_1 <- meffil.qc(...)
-qc.objects_2 <- meffil.qc(...)
+qc.objects1 <- meffil.qc(samplesheet1, cell.type.reference="blood gse35069 complete", verbose=TRUE)
+save(qc.objects1, file="qc-objects-1.rda")
 ```
-Then:
+
+On another server, dataset 2 objects are generated similarly and saved to a file "qc-objects-2.rda".
+
+The two RData files are then sent to a central compute server and loaded for normalization.
 ```
-y <- meffil.plot.pc.fit(c(qc.objects_1,qc.objects_2))
-ggsave(y$plot,filename="pc.fit.combined.pdf",height=6,width=6)
-
-#check pc.fit.combined.pdf to determine number of pcs.
-
-pc <- 10 
-
-norm.objects <- meffil.normalize.quantiles(c(qc.objects_1,qc.objects_2), number.pcs=pc)
-save(norm.objects,file=paste("norm.obj.pc",pc,".Robj",sep=""))
-
-# first dataset
-norm.objects_1 <- norm.objects[names(norm.objects) %in% names(qc.objects_1)]
-save(norm.objects_1, file="norm.objects_1.RData")
-
-norm.beta_1 <- meffil.normalize.samples(norm.objects_1, cpglist.remove=qc.summary_1$bad.cpgs$name)
-save(norm.beta_1,file="norm.beta_1.RData")
-
-# second dataset
-norm.objects_2=norm.objects[names(norm.objects) %in% names(qc.objects_2)]
-save(norm.objects_2, file="norm.objects_2.RData")
-
-norm.beta_2 <- meffil.normalize.samples(norm.objects_2, cpglist.remove=qc.summary_2$bad.cpgs$name)
-save(norm.beta_2,file="norm.beta_2.RData")
-
-
+load("qc-objects-1.rda")
+load("qc-objects-2.rda")
+qc.objects <- c(qc.objects1, qc.objects2)
 ```
+
+Before normalization, we estimate the correct number of 
+control probe principal components to include in the 
+normalization.
+```
+y <- meffil.plot.pc.fit(qc.objects)
+ggsave(y$plot,filename="pc-fit-combined.pdf",height=6,width=6)
+```
+
+The plot in "pc-fit-combined.pdf" should help identify the number of principal components.
+We assume that it was 10 and proceed with normalization.
+```
+norm.objects <- meffil.normalize.quantiles(qc.objects, number.pcs=10)
+```
+
+We then save the normalized objects and send them back to their
+respective dataset locations (servers 1 and 2).
+```
+norm.objects1 <- norm.objects[names(norm.objects) %in% names(qc.objects1)]
+save(norm.objects1,file="norm-objects-1.rda")
+norm.objects2 <- norm.objects[names(norm.objects) %in% names(qc.objects2)]
+save(norm.objects2,file="norm-objects-2.rda")
+```
+
+On server 1 where dataset 1 is located,
+the dataset is normalized using the normalized QC objects. 
+```
+load("norm-objects-1.rda")
+beta1 <- meffil.normalize.samples(norm.objects1, ...) ## fill in remaining arguments as appropriate for dataset 1
+```
+
+The same is done on server 2 for dataset 2.
+```
+load("norm-objects-2.rda")
+beta2 <- meffil.normalize.samples(norm.objects1, ...) ## fill in remaining arguments as appropriate for dataset 2
+```
+
+The normalized methylation levels now in `beta1` and `beta2` are exactly the same as if 
+datasets 1 and 2 had been located on a single server and been normalized together as a single
+dataset. 
