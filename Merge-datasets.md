@@ -64,3 +64,4 @@ dataset.
 to any number.  
 3. EWAS can then be performed on each dataset separately and the summary statistics meta-analyzed on a central server.  [We show that](https://www.biorxiv.org/content/early/2017/04/27/125963) this can reduce heterogeneity.  The entire procedure is visualized below for three datasets.
 
+![meta-analysis](https://github.com/perishky/meffil/blob/master/docs/meta-analysis.png)
