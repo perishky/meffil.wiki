@@ -1,5 +1,3 @@
-### Meffil
-
 Welcome to meffil! This wiki will guide you through processing and analyzing 450k and 850k (EPIC) methylation arrays.
 
 **Please make sure you have installed version 1.0.0 or higher.** You can check the version like this:
