@@ -6,13 +6,14 @@ meffil.list.cell.type.references()
 qc.objects <- meffil.qc(samplesheet, cell.type.reference="blood gse35069 complete", verbose=TRUE)
 save(qc.objects,file="qc.objects.Robj")
 ```
-###Extraction of cell counts from qc.objects
-   ```r
-   cc<-t(sapply(qc.objects, function(obj) obj$cell.counts$counts))
-   cc<-data.frame(IID=row.names(cc),cc)
-   write.table(cc,"cellcounts.txt",sep="\t",row.names=F,col.names=T,quote=F)
-   ```
-###Estimate cell counts from normalised betas if you don't have idat files
+### Extraction of cell counts from qc.objects
+```r
+cc<-t(sapply(qc.objects, function(obj) obj$cell.counts$counts))
+cc<-data.frame(IID=row.names(cc),cc)
+write.table(cc,"cellcounts.txt",sep="\t",row.names=F,col.names=T,quote=F)
+```
+
+### Estimate cell counts from normalised betas if you don't have idat files
 
 ```r
 cellcounts<-meffil.estimate.cell.counts.from.betas(norm.beta,cell.type.reference=cellcountref,verbose=T)
