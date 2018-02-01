@@ -14,7 +14,7 @@ Meffil has been optimised for speed and memory, and instructions on how to do th
 4. [Functional normalizing separate datasets](Functional-normalizing-separate-datasets)
 5. [Extracting structural variants](Extracting-structural-variants)
 6. [Estimating cellcounts](Estimating-cell-counts)
-7. [Running EWAS](EWAS)
+7. [Running EWAS](Running-EWAS)
 8. [Extracting CpG annotations](Extracting-CpG-annotations)
 9. [Extracting detection p-values](Extracting-detection-p-values)
 10. [Extracting methylated and unmethylated intensities](Extracting-methylated-and-unmethylated-intensities)
