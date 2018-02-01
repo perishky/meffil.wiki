@@ -13,7 +13,7 @@ Meffil has been optimised for speed and memory, and instructions on how to do th
 1. [Installation](Installation)
 2. [Sample QC](Methylation-sample-QC)
 3. [Quantile normalisation](Methylation-normalisation)
-4. [Normalising separate datasets](Merge-datasets)
+4. [Quantile normalising separate datasets](Merge-datasets)
 5. [Extracting structural variants](Structural-variants)
 6. [Estimating cellcounts](Cellcounts)
 7. [Running EWAS](EWAS)
