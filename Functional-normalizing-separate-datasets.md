@@ -6,7 +6,7 @@ QC for dataset 1 is performed as [Perform sample QC](previously described for a 
 This includes creating a samplesheet and then generating QC objects, cell count estimates and QC summaries 
 and reports.
 Below we just show the step where QC objects are created and then saved to an RData file.
-```
+```r
 qc.objects1 <- meffil.qc(samplesheet1, cell.type.reference="blood gse35069 complete", verbose=TRUE)
 save(qc.objects1, file="qc-objects-1.rda")
 ```
@@ -14,7 +14,7 @@ save(qc.objects1, file="qc-objects-1.rda")
 On another server, dataset 2 objects are generated similarly and saved to a file "qc-objects-2.rda".
 
 The two RData files are then sent to a central compute server and loaded for normalization.
-```
+```r
 load("qc-objects-1.rda")
 load("qc-objects-2.rda")
 qc.objects <- c(qc.objects1, qc.objects2)
@@ -23,20 +23,20 @@ qc.objects <- c(qc.objects1, qc.objects2)
 Before normalization, we estimate the correct number of 
 control probe principal components to include in the 
 normalization.
-```
+```r
 y <- meffil.plot.pc.fit(qc.objects)
 ggsave(y$plot,filename="pc-fit-combined.pdf",height=6,width=6)
 ```
 
 The plot in "pc-fit-combined.pdf" should help identify the number of principal components.
 We assume that it was 10 and proceed with normalization.
-```
+```r
 norm.objects <- meffil.normalize.quantiles(qc.objects, number.pcs=10)
 ```
 
 We then save the normalized objects and send them back to their
 respective dataset locations (servers 1 and 2).
-```
+```r
 norm.objects1 <- norm.objects[names(norm.objects) %in% names(qc.objects1)]
 save(norm.objects1,file="norm-objects-1.rda")
 norm.objects2 <- norm.objects[names(norm.objects) %in% names(qc.objects2)]
@@ -45,13 +45,13 @@ save(norm.objects2,file="norm-objects-2.rda")
 
 On server 1 where dataset 1 is located,
 the dataset is normalized using the normalized QC objects. 
-```
+```r
 load("norm-objects-1.rda")
 beta1 <- meffil.normalize.samples(norm.objects1, ...) ## fill in remaining arguments as appropriate for dataset 1
 ```
 
 The same is done on server 2 for dataset 2.
-```
+```r
 load("norm-objects-2.rda")
 beta2 <- meffil.normalize.samples(norm.objects1, ...) ## fill in remaining arguments as appropriate for dataset 2
 ```
