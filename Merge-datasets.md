@@ -61,4 +61,6 @@ beta2 <- meffil.normalize.samples(norm.objects1, ...) ## fill in remaining argum
 datasets 1 and 2 had been located on a single server and been normalized together as a single
 dataset.
 2. This procedure does not need to be limited to two datasets. The same approach could be applied 
-to any number. 
+to any number.  
+3. EWAS can then be performed on each dataset separately and the summary statistics meta-analyzed on a central server.  [We show that](https://www.biorxiv.org/content/early/2017/04/27/125963) this can reduce heterogeneity.  The entire procedure is visualized below for three datasets.
+
