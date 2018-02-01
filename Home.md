@@ -13,7 +13,7 @@ Meffil has been optimised for speed and memory, and instructions on how to do th
 3. [Quantile normalisation](Quantile-normalization)
 4. [Quantile normalising separate datasets](Quantile-normalizing-separate-datasets)
 5. [Extracting structural variants](Extracting-structural-variants)
-6. [Estimating cellcounts](Estimating-ell-counts)
+6. [Estimating cellcounts](Estimating-cell-counts)
 7. [Running EWAS](EWAS)
 8. [Extracting CpG annotations](Extracting-CpG-annotations)
 9. [Extracting detection p-values](Extracting-detection-p-values)
