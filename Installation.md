@@ -1,4 +1,4 @@
-Install the `meffil` R package for the first time. On the command line:
+Install the `meffil` R package for the first time. In R:
 
 ```r
 source("http://bioconductor.org/biocLite.R")
