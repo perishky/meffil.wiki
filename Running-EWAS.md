@@ -4,8 +4,8 @@ Meffil has four different EWAS models implemented:
 
 1. none=no covariates
 2. all=user covariates
-3. isva0=independent surrogate variables (unsupervised)
-4. isva1=independent surrogate variables derived using "all" and "isva0" covariates (supervised)
+3. sva=surrogate variables in addition to user covariates
+4. isva=independent surrogate variables in addition to user covariates
 
 See [here](http://www.ncbi.nlm.nih.gov/pubmed/21471010/) for a link to the isva paper.
 
@@ -37,7 +37,7 @@ ewas.ret <- meffil.ewas(norm.beta, variable=phen[,1], covariates=covs,
 ewas.parameters <- meffil.ewas.parameters(sig.threshold=1e-7,  ## EWAS p-value threshold
                                           max.plots=100, ## plot at most 100 CpG sites
                                           qq.inflation.method="regression",  ## measure inflation using regression
-                                          model="isva1") ## select default EWAS model
+                                          model="sea") ## select default EWAS model
 
 ewas.summary<-meffil.ewas.summary(ewas.ret,norm.beta,parameters=ewas.parameters)                              
 
