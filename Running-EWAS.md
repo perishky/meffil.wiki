@@ -29,6 +29,7 @@ covs <- covs[match(colnames(norm.beta), rownames(covs)), , drop=FALSE]
 stopifnot(identical(rownames(covs), colnames(norm.beta)))
     
 ewas.ret <- meffil.ewas(norm.beta, variable=phen[,1], covariates=covs, isva=F) 
+save(ewas.ret, file="myewas.Robj")
 
 # This function sets your default model and your significance threshold. It will show statistics for all four models for all CpGs that pass significance threshold with the default model.
 
