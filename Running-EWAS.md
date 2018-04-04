@@ -37,7 +37,7 @@ ewas.ret <- meffil.ewas(norm.beta, variable=phen[,1], covariates=covs,
 ewas.parameters <- meffil.ewas.parameters(sig.threshold=1e-7,  ## EWAS p-value threshold
                                           max.plots=100, ## plot at most 100 CpG sites
                                           qq.inflation.method="regression",  ## measure inflation using regression
-                                          model="sea") ## select default EWAS model
+                                          model="sva") ## select default EWAS model
 
 ewas.summary<-meffil.ewas.summary(ewas.ret,norm.beta,parameters=ewas.parameters)                              
 
