@@ -27,7 +27,8 @@ stopifnot(identical(rownames(phen), colnames(norm.beta)))
     
 covs <- covs[match(colnames(norm.beta), rownames(covs)), , drop=FALSE]
 stopifnot(identical(rownames(covs), colnames(norm.beta)))
-    
+
+set.seed(123456) #to make siva and sva reproducible you need to set a seed.    
 ewas.ret <- meffil.ewas(norm.beta, variable=phen[,1], covariates=covs, isva=F) 
 save(ewas.ret, file="myewas.Robj")
 
