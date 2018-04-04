@@ -34,10 +34,13 @@ ewas.ret <- meffil.ewas(norm.beta, variable=phen[,1], covariates=covs,
                         winsorize.pct = NA, ## do not handle outliers by winsorization
                         most.variable = most.variable) 
 
+# This function sets your default model and your significance threshold. It will show statistics for all four models for all CpGs that pass significance threshold with the default model.
+
 ewas.parameters <- meffil.ewas.parameters(sig.threshold=1e-7,  ## EWAS p-value threshold
                                           max.plots=100, ## plot at most 100 CpG sites
                                           qq.inflation.method="regression",  ## measure inflation using regression
-                                          model="sva") ## select default EWAS model
+                                          model="sva") ## select default EWAS model; 
+
 
 ewas.summary<-meffil.ewas.summary(ewas.ret,norm.beta,parameters=ewas.parameters)                              
 
