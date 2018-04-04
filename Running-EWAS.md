@@ -7,7 +7,7 @@ Meffil has four different EWAS models implemented:
 3. sva=surrogate variables in addition to user covariates
 4. isva=independent surrogate variables in addition to user covariates
 
-See [here](http://www.ncbi.nlm.nih.gov/pubmed/21471010/) for a link to the isva paper.
+See [here](https://www.ncbi.nlm.nih.gov/pubmed/17907809) for a link to the sva paper and [here](http://www.ncbi.nlm.nih.gov/pubmed/21471010/) for the isva paper.
 
 ### Running EWAS
 ```r
