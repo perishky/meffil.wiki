@@ -15,6 +15,7 @@ Meffil has been optimised for speed and memory, and instructions on how to do th
 5. [Extracting structural variants](Extracting-structural-variants)
 6. [Estimating cellcounts](Estimating-cell-counts)
 7. [Running EWAS](Running-EWAS)
+8. [Removing chrX and chrY probes](Removing-chrX-and-chrY-probes)
 8. [Extracting CpG annotations](Extracting-CpG-annotations)
 9. [Extracting detection p-values](Extracting-detection-p-values)
 10. [Extracting methylated and unmethylated intensities](Extracting-methylated-and-unmethylated-intensities)
