@@ -35,7 +35,7 @@ save(ewas.ret, file="myewas.Robj")
 
 ewas.parameters <- meffil.ewas.parameters(sig.threshold=1e-7,  ## EWAS p-value threshold
                                           max.plots=100, ## plot at most 100 CpG sites
-                                          qq.inflation.method="regression",  ## measure inflation using regression
+                                          qq.inflation.method="median",  ## measure inflation using median
                                           model="sva") ## select default EWAS model; 
 
 
