@@ -27,12 +27,8 @@ stopifnot(identical(rownames(phen), colnames(norm.beta)))
     
 covs <- covs[match(colnames(norm.beta), rownames(covs)), , drop=FALSE]
 stopifnot(identical(rownames(covs), colnames(norm.beta)))
-
-most.variable <- min(nrow(norm.beta), 20000) ## number most variable probes for ISVA
     
-ewas.ret <- meffil.ewas(norm.beta, variable=phen[,1], covariates=covs, 
-                        winsorize.pct = NA, ## do not handle outliers by winsorization
-                        most.variable = most.variable) 
+ewas.ret <- meffil.ewas(norm.beta, variable=phen[,1], covariates=covs, isva=F) 
 
 # This function sets your default model and your significance threshold. It will show statistics for all four models for all CpGs that pass significance threshold with the default model.
 
