@@ -4,7 +4,7 @@
 3. [Functional normalization](Functional-normalization)
 4. [Functional normalizing separate datasets](Functional-normalizing-separate-datasets)
 5. [Extracting structural variants](Extracting-structural-variants)
-6. [Estimating cellcounts](Estimating-cell-counts)
+6. [Estimating cellcounts](Estimating-cellular-composition)
 7. [Removing chrX and chrY probes](Removing-chrX-and-chrY-probes)
 8. [Running EWAS](Running-EWAS)
 9. [Extracting CpG annotations](Extracting-CpG-annotations)
