@@ -1,6 +1,12 @@
-Welcome to meffil! This wiki will guide you through processing and analyzing 450k and 850k (EPIC) methylation arrays.
+Welcome to meffil! 
 
-**Please make sure you have installed version 1.0.0 or higher.** You can check the version like this:
+> Min JL, Hemani G, Davey Smith G, Relton C, Suderman M.
+> [Meffil: efficient normalization and analysis of very large DNA methylation datasets](https://www.ncbi.nlm.nih.gov/pubmed/29931280).
+> Bioinformatics. 2018 Jun 21.
+
+This wiki will guide you through processing and analyzing 450k and 850k (EPIC) methylation arrays.
+
+**Please make sure you have installed version 1.1.0 or higher.** You can check the version like this:
 
 ```
 packageVersion("meffil")
