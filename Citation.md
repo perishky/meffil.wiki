@@ -1,5 +1,3 @@
 Please cite meffil paper using reference below:
 
-Josine Min, Gibran Hemani, George Davey Smith, Caroline L Relton, Matthew Suderman. 
-Meffil: efficient normalisation and analysis of very large DNA methylation samples.
-bioRxiv 125963; https://doi.org/10.1101/125963
+Min, J. L., Hemani, G., Davey Smith, G., Relton, C. & Suderman, M. Meffil: efficient normalization and analysis of very large DNA methylation datasets. Bioinformatics (2018). doi:10.1093/bioinformatics/bty476
