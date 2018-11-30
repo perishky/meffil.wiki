@@ -27,7 +27,7 @@ Meffil has been optimised for speed and memory, and instructions on how to do th
 11. [Extracting methylated and unmethylated intensities](Extracting-methylated-and-unmethylated-intensities)
 12. [Citation](Citation)
 
-In addition, the [tests](https://github.com/perishky/meffil/tests) directory has several complete analysis examples applied to publicly available datasets.
+In addition, the [tests](https://github.com/perishky/meffil/R/tests) directory has several complete analysis examples applied to publicly available datasets.
 
 1. [Normalization of a small GEO dataset (GSE86831)](http://htmlpreview.github.io/?https://github.com/perishky/meffil/blob/master/tests/html/GSE86831.html)
 2. [Normalization of a slightly larger GEO dataset (GSE55491) and calculation of cell count estimates](http://htmlpreview.github.io/?https://github.com/perishky/meffil/blob/master/tests/html/450k-demo.html)
