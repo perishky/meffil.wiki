@@ -26,3 +26,15 @@ Meffil has been optimised for speed and memory, and instructions on how to do th
 10. [Extracting detection p-values](Extracting-detection-p-values)
 11. [Extracting methylated and unmethylated intensities](Extracting-methylated-and-unmethylated-intensities)
 12. [Citation](Citation)
+
+In addition, the [tests](https://github.com/perishky/meffil/tests) has several complete analysis examples applied to publicly available datasets.
+
+1. [Normalization of a small GEO dataset (GSE86831)](http://htmlpreview.github.io/?https://github.com/perishky/meffil/blob/master/tests/html/GSE86831.html)
+2. [Normalization of a slightly larger GEO dataset (GSE55491) and calculation of cell count estimates](http://htmlpreview.github.io/?https://github.com/perishky/meffil/blob/master/tests/html/450k-demo.html)
+3. [Normalization of an Illumina EPIC dataset](http://htmlpreview.github.io/?https://github.com/perishky/meffil/blob/master/tests/html/epic-demo.html)
+4. [Normalization of Illumina 450K and EPIC microarrays together](http://htmlpreview.github.io/?https://github.com/perishky/meffil/blob/master/tests/html/450k-and-epic.html) 
+5. [Normalization of a cord blood dataset and comparison of cord cell count estimates](http://htmlpreview.github.io/?https://github.com/perishky/meffil/blob/master/tests/html/cord.html)
+6. [Epigenome-wide association study](http://htmlpreview.github.io/?https://github.com/perishky/meffil/blob/master/tests/html/ewas.html)
+7. [Saving normalized data to disk to minimize memory requirements](http://htmlpreview.github.io/?https://github.com/perishky/meffil/blob/master/tests/html/gds.html)
+8. [Comprehensive comparison to minfi outputs](http://htmlpreview.github.io/?https://github.com/perishky/meffil/blob/master/tests/html/minfi.html)
+9. [Adjusting for random effects in functional normalization](http://htmlpreview.github.io/?https://github.com/perishky/meffil/blob/master/tests/html/random.html) 
