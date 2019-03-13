@@ -2,6 +2,8 @@ Install the `meffil` R package for the first time. In R:
 
 ```r
 source("http://bioconductor.org/biocLite.R")
+biocLite("SmartSVA")
+biocLite("sva")
 biocLite("illuminaio")
 biocLite("limma")
 biocLite("IlluminaHumanMethylation450kmanifest")
