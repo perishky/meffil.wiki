@@ -1,5 +1,18 @@
-Install the `meffil` R package for the first time. In R:
+Install the `meffil` R package for the first time. In R (version 3.5 or above):
 
+```r
+install.packages("BiocManager")
+BiocManager::install("SmartSVA")
+BiocManager::install("SmartSVA")
+BiocManager::install("sva")
+BiocManager::install("illuminaio")
+BiocManager::install("limma")
+BiocManager::install("IlluminaHumanMethylation450kmanifest")
+BiocManager::install("IlluminaHumanMethylation450kanno.ilmn12.hg19")
+BiocManager::install("CopyNumber450kData")
+BiocManager::install("DNAcopy")
+```
+In earlier versions of R:
 ```r
 source("http://bioconductor.org/biocLite.R")
 biocLite("SmartSVA")
@@ -10,6 +23,10 @@ biocLite("IlluminaHumanMethylation450kmanifest")
 biocLite("IlluminaHumanMethylation450kanno.ilmn12.hg19")
 biocLite("CopyNumber450kData")
 biocLite("DNAcopy")
+```
+
+In all versions of R, complete the installation as follows:
+```r
 install.packages("markdown")
 install.packages("knitr")
 install.packages("devtools")
