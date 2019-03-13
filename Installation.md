@@ -3,7 +3,6 @@ Install the `meffil` R package for the first time. In R (version 3.5 or above):
 ```r
 install.packages("BiocManager")
 BiocManager::install("SmartSVA")
-BiocManager::install("SmartSVA")
 BiocManager::install("sva")
 BiocManager::install("illuminaio")
 BiocManager::install("limma")
