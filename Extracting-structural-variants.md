@@ -29,7 +29,7 @@ Note: use 'biocLite' instead of 'BiocManager::install' for older installations o
 > https://bioc.ism.ac.jp/packages/3.3/data/experiment/src/contrib/CopyNumber450kData_1.8.0.tar.gz
 >
 > Then install the package, either from the command line `R CMD INSTALL CopyNumber450kData_1.8.0.tar.gz`
-> or in R using `r install.packages("CopyNumber450kData_1.8.0.tar.gz", repos = NULL, type="source")`
+> or in R using `install.packages("CopyNumber450kData_1.8.0.tar.gz", repos = NULL, type="source")`
 > (this assumes that the file was downloaded to your current working directory).
 
 Once installed, make the data available to meffil:
