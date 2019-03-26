@@ -17,10 +17,11 @@ At this point please ensure that the `Sample_Name` column contains the actual sa
 Copy number is estimated by comparison to a reference dataset.  One is available from Bioconductor package CopyNumber450kData.  To use it, ensure that the package is installed:
 
 ```{r}
-biocLite("IlluminaHumanMethylation450kmanifest")
-biocLite("IlluminaHumanMethylation450kanno.ilmn12.hg19")
-biocLite("CopyNumber450kData")
+BiocManager::install("IlluminaHumanMethylation450kmanifest")
+BiocManager::install("IlluminaHumanMethylation450kanno.ilmn12.hg19")
+BiocManager::install("CopyNumber450kData")
 ```
+Note: use 'biocLite' instead of 'BiocManager::install' for older installations of Bioconductor.
 
 Once installed, make the data available to meffil:
 
