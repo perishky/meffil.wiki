@@ -6,7 +6,6 @@ BiocManager::install("SmartSVA")
 BiocManager::install("sva")
 BiocManager::install("illuminaio")
 BiocManager::install("limma")
-BiocManager::install("CopyNumber450kData")
 BiocManager::install("DNAcopy")
 ```
 In earlier versions of R:
@@ -16,7 +15,6 @@ biocLite("SmartSVA")
 biocLite("sva")
 biocLite("illuminaio")
 biocLite("limma")
-biocLite("CopyNumber450kData")
 biocLite("DNAcopy")
 ```
 
