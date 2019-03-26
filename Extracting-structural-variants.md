@@ -23,6 +23,13 @@ BiocManager::install("CopyNumber450kData")
 ```
 Note: use 'biocLite' instead of 'BiocManager::install' for older installations of Bioconductor.
 
+> CopyNumber450kData is not available in the most recent versions of Bioconductor. 
+> If the install fails, then you can install from source.  First download the source file:
+> 
+> https://bioc.ism.ac.jp/packages/3.3/data/experiment/src/contrib/CopyNumber450kData_1.8.0.tar.gz
+>
+> Then install the package, e.g. `R CMD INSTALL CopyNumber450kData_1.8.0.tar.gz`
+
 Once installed, make the data available to meffil:
 
 ```r
