@@ -19,13 +19,14 @@ Generate a samplesheet with your samples. The samplesheet can be generated autom
 `Basename` is the path to the idat file without the _Red.idat and _Grn.idat extension.  It tries to parse the basenames to guess if the Sentrix plate and positions are present. 
 
 ```r
-samplesheet <- meffil.create.samplesheet(path_to_idat_files)
+samplesheet <- meffil.create.samplesheet(path_to_idat_files, recursive=TRUE)
 ```
 
 Please note: 
-- If you have your idat files in more than one directory you need to make a samplesheet for each directory followed by `rbind` to combine the samplesheets into one sample sheet. Please contact us if you have idat files in multiple directories. 
-- If you have more idat files in your directory than needed you can simply delete the rows from the sample sheet.
-- At this point it is worthwhile to manually modify the samplesheet data frame to replace the actual sample IDs in the `Sample_Name` column if necessary, and to add the sex values to the `Sex` column. Don't change these column names though.
+- If you have your idat files in multiple directories, then you can run `meffil.create.samplesheet` with the path set to the base directory and with `recursive=T`.  This will search through all subdirectories to find idat files.
+- If this is not optimal for some reason (e.g. the base directory would include idat files from too many other projects), then you can create multiple samplesheets by calling `meffil.create.sampleseheet` for each directory and then use `rbind` to combine them all together into a single samplesheet.
+- If you retrieve idat files you do not want to analyse, then you can simply remove those corresponding rows from the sample sheet.
+- At this point it is worthwhile to manually modify the samplesheet data frame to replace the actual sample IDs in the `Sample_Name` column if necessary, and to add the sex values to the `Sex` column. It is fine to add additional columns to the samplesheet, but do not remove existing columns as they are required for downstream analyses.
 
 Alternatively, if you have already a samplesheet with batch variables you can read it in using:
 ```r
