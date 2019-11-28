@@ -6,6 +6,7 @@ BiocManager::install("SmartSVA")
 BiocManager::install("illuminaio")
 BiocManager::install("limma")
 BiocManager::install("DNAcopy")
+BiocManager::install("preprocessCore")
 ```
 In earlier versions of R:
 ```r
