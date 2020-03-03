@@ -26,8 +26,20 @@ library(devtools)
 install_github("perishky/meffil")
 ```
 
-If the `install_github` command above fails, 
-then you can try the following from the command line (option 2):
+If the `install_github` command above fails
+and you noticed a message like this:
+```
+Error: (converted from warning)
+```
+then you can try the following (option 2):
+```
+install.packages("remotes")
+Sys.setenv(R_REMOTES_NO_ERRORS_FROM_WARNINGS="true")
+remotes::install_github("perishky/meffil")
+```
+
+If that doesn't resolve the problem,
+then you can try the following from the command line (option 3):
 ```
 wget https://github.com/perishky/meffil/releases/download/v1.0.0/meffil.tar.gz
 R CMD INSTALL meffil.tar.gz
