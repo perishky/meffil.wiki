@@ -10,4 +10,5 @@
 9. [Extracting CpG annotations](Extracting-CpG-annotations)
 10. [Extracting detection p-values](Extracting-detection-p-values)
 11. [Extracting methylated and unmethylated intensities](Extracting-methylated-and-unmethylated-intensities)
-12. [Citation](Citation)
+12. [Generate normalization report from normalised betas](Generate-normalization-report-from-normalised-betas)
+13. [Citation](Citation)
