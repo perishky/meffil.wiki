@@ -1,4 +1,4 @@
-Meffil has annotations implemented for the 450 and EPIC arrays. The positions are based on hg19, b37.
+Meffil has annotations implemented for the 450k and EPIC arrays. The positions are based on hg19, b37.
 
 ```r
 meffil.list.featuresets()
