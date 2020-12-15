@@ -41,6 +41,6 @@ remotes::install_github("perishky/meffil")
 If that doesn't resolve the problem,
 then you can try the following from the command line (option 3):
 ```
-wget https://github.com/perishky/meffil/releases/download/v1.0.0/meffil.tar.gz
+wget https://github.com/perishky/meffil/releases/download/v1.1.1/meffil.tar.gz
 R CMD INSTALL meffil.tar.gz
 ```
