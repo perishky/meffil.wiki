@@ -26,7 +26,7 @@ Meffil has been optimised for speed and memory, and instructions on how to do th
 10. [Extracting detection p-values](Extracting-detection-p-values)
 11. [Extracting methylated and unmethylated intensities](Extracting-methylated-and-unmethylated-intensities)
 12. [Generate normalization report from normalised betas](Generate-normalization-report-from-normalised-betas)
-13. [Full pipeline for handling **large** datasets that cannot be loaded into memory](massive-dataset-pipeline)
+13. [Full pipeline for analysing massive datasets](Full-pipeline-for-analysing-massive-datasets)
 14. [Citation](Citation)
 
 In addition, the [tests](https://github.com/perishky/meffil/tree/master/tests) directory has several complete analysis examples applied to publicly available datasets.
