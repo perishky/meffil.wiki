@@ -26,7 +26,8 @@ Meffil has been optimised for speed and memory, and instructions on how to do th
 10. [Extracting detection p-values](Extracting-detection-p-values)
 11. [Extracting methylated and unmethylated intensities](Extracting-methylated-and-unmethylated-intensities)
 12. [Generate normalization report from normalised betas](Generate-normalization-report-from-normalised-betas)
-13. [Citation](Citation)
+13. [Full pipeline for handling **large** datasets that cannot be loaded into memory](massive-dataset-pipeline)
+14. [Citation](Citation)
 
 In addition, the [tests](https://github.com/perishky/meffil/tree/master/tests) directory has several complete analysis examples applied to publicly available datasets.
 
@@ -38,3 +39,4 @@ In addition, the [tests](https://github.com/perishky/meffil/tree/master/tests) d
 6. [Saving normalized data to disk to minimize memory requirements and performing a basic EWAS without loading the full dataset into memory](http://htmlpreview.github.io/?https://github.com/perishky/meffil/blob/master/tests/html/gds.html)
 7. [Comprehensive comparison to minfi outputs](http://htmlpreview.github.io/?https://github.com/perishky/meffil/blob/master/tests/html/minfi.html)
 8. [Adjusting for random effects in functional normalization](http://htmlpreview.github.io/?https://github.com/perishky/meffil/blob/master/tests/html/random.html) 
+9. [QC, normalization and EWAS without loading the full dataset into memory](http://htmlpreview.github.io/?https://github.com/perishky/meffil/blob/master/tests/html/gds.html) 
