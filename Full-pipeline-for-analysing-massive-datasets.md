@@ -68,11 +68,11 @@ meffil.normalization.report(norm.summary, output.file="normalization/report.html
 ```
 
 A subset or even the entire methylation matrix can be loaded into memory 
-using the `meffil.retrieve.methylation` function.
+using the `meffil.gds.methylation` function.
 ```r
 sites <- c("cg20076442", "cg25953130", "cg04521626", "cg14097568")
 samples <- samplesheet$Sample_Name[1:5]
-beta <- meffil.retrieve.methylation(gds.filename, sites=sites, samples=samples)
+beta <- meffil.gds.methylation(gds.filename, sites=sites, samples=samples)
 ```
 
 EWAS can also be performed while loading data for one CpG site at a time.
@@ -109,5 +109,5 @@ It is possible to apply an arbitrary function to rows (CpG sites) or columns (sa
 of the methylation matrix in the GDS file. 
 In the following example, we calculate the methylation variance of each CpG site.
 ```r
-cpg.var <- meffil.apply.methylation(gds.filename, bysite=T, type="double", FUN=var, na.rm=T)
+cpg.var <- meffil.gds.apply(gds.filename, bysite=T, type="double", FUN=var, na.rm=T)
 ```
