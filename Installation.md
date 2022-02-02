@@ -44,3 +44,13 @@ then you can try the following from the command line (option 3):
 wget https://github.com/perishky/meffil/releases/download/v1.1.1/meffil.tar.gz
 R CMD INSTALL meffil.tar.gz
 ```
+
+Installation on a **Mac** may fail due to problems installing the 
+[Cairo R package](https://cran.r-project.org/web/packages/Cairo/index.html).  
+The [Cairo R package](https://cran.r-project.org/web/packages/Cairo/index.html)
+requires that the [Cairo Graphics Library](https://www.cairographics.org/download/)
+and [XQuartz](https://www.xquartz.org/) are installed. 
+After these have been installed, the Cairo R package can be installed in R:
+```
+install.packages("Cairo")
+```
