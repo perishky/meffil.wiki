@@ -5,6 +5,8 @@ The `meffil.qc` function processes your `idat` files and returns a qc.object for
   * `"blood gse35069 complete"` Same as `"blood gse35069"` above but replaces granulocytes with eosinophils and neutrophils.
   * `"blood gse35069 chen"` Same as `"blood gse35069"` above but restricted to CpG sites in Table E2 of
 [Chen et al. (J Allergy Clin Immunol. 2017)](https://www.ncbi.nlm.nih.gov/pubmed/28069425).
+  * `"blood idoloptimized"` Recreates cell type reference from bioconductor package [FlowSorted.Blood.EPIC](https://doi.org/doi:10.18129/B9.bioc.FlowSorted.Blood.EPIC) but restricted to the `IDOLOptimizedCpGs450klegacy` CpG sites.
+  * "blood idoloptimized epic" Recreates cell type reference from bioconductor package [FlowSorted.Blood.EPIC](https://doi.org/doi:10.18129/B9.bioc.FlowSorted.Blood.EPIC).
 
 * **Cord blood**
   * `"andrews and bakulski cord blood"` Recreates cell type reference from bioconductor package [FlowSorted.CordBlood.450k](https://doi.org/doi:10.18129/B9.bioc.FlowSorted.CordBlood.450k).
