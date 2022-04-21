@@ -1,4 +1,4 @@
-Install the `meffil` R package for the first time. In R (version 3.5 or above):
+Install the `meffil` R package for the first time. In R (version 4.0 or above):
 
 ```r
 install.packages("BiocManager")
@@ -8,6 +8,19 @@ BiocManager::install("limma")
 BiocManager::install("DNAcopy")
 BiocManager::install("preprocessCore")
 ```
+In R (version 3.5 or above):
+
+```r
+wget https://cran.r-project.org/src/contrib/Archive/fastICA/fastICA_1.2-2.tar.gz
+R CMD INSTALL fastICA_1.2-2.tar.gz
+install.packages("BiocManager")
+BiocManager::install("SmartSVA")
+BiocManager::install("illuminaio")
+BiocManager::install("limma")
+BiocManager::install("DNAcopy")
+BiocManager::install("preprocessCore")
+```
+
 In earlier versions of R:
 ```r
 source("http://bioconductor.org/biocLite.R")
