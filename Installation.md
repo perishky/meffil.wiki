@@ -1,4 +1,6 @@
-Install the `meffil` R package for the first time. In R (version 4.0 or above):
+Install the `meffil` R package for the first time. 
+
+In R (version 4.0 or above):
 
 ```r
 install.packages("BiocManager")
