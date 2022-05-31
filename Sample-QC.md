@@ -67,7 +67,8 @@ It is important that the SNPs in your genotype data and the methylation levels i
 In R:
 
 ```r
-writeLines(meffil.snp.names(), con="snp-names.txt")
+featureset <- qc.objects[[1]]$featureset
+writeLines(meffil.snp.names(featureset), con="snp-names.txt")
 ```
 
 In the UNIX command shell (you will need `plink1.90`, available [here](https://www.cog-genomics.org/plink2))
