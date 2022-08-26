@@ -60,9 +60,10 @@ names(qc.objects[[1]])
 qc.objects[[1]]$sample.name
 ```
 
-### Obtaining genotype data to check for ID mismatches
+### Obtaining genotype data to check for ID mismatches (if you have genotype array data available)
 
-It is important that the SNPs in your genotype data and the methylation levels in this data have corresponding IDs. This can be done as part of the QC process by extracting a set of control SNPs from your genotype data.
+If you have genotype data available on the same individuals with methylation profiles you can check for ID mismatches. The methylation arrays have 65 SNPs which can be extracted from the methylation data. These 65 SNPs can be compared to genotypes measured with genotype arrays. 
+
 
 In R:
 
@@ -71,7 +72,8 @@ featureset <- qc.objects[[1]]$featureset
 writeLines(meffil.snp.names(featureset), con="snp-names.txt")
 ```
 
-In the UNIX command shell (you will need `plink1.90`, available [here](https://www.cog-genomics.org/plink2))
+'snp-names.txt' has the SNP ids from the SNPs on the methylation arrays. You now need to extract these SNPs from the genotype arrays. Using the UNIX command shell (you will need `plink1.90`, available [here](https://www.cog-genomics.org/plink2)) you can can extract these SNPs from the genotype array profiled genotype data. You will need to have your genotype data in bed/bim/fam format (https://www.cog-genomics.org/plink/2.0/input#bed) 
+
 
 ```r
 plink --bfile dataset --extract snp-names.txt --recode A --out genotypes
