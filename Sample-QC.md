@@ -102,10 +102,10 @@ We can now set some parameters for the QC of the raw data.
 )
 ```
 
-- `beadnum.samples.threshold` = fraction of probes that failed the threshold of 3 beads.
-- `detectionp.samples.threshold` = fraction of probes that failed a detection.pvalue threshold of 0.01.
-- `beadnum.cpgs.threshold` = fraction of samples that failed the threshold of 3 beads.
-- `detectionp.cpgs.threshold` = fraction of samples that failed the detection.pvalue threshold of 0.01.
+- `beadnum.samples.threshold` = maximum threshold on the fraction of probes with too few detected beads (minimum number of detected beads is defined by setting the `beads.threshold` parameter of `meffil.qc()` or `meffil.normalize.dataset()`). Samples with probe fractions above this are excluded from the final dataset.
+- `detectionp.samples.threshold` = maximum threshold on the fraction of undetected probes (probe detection is defined by setting the maximum probe detection p-value threshold parameter `detection.threshold` of `meffil.qc()` or `meffil.normalize.dataset()`).  Samples with probe fractions above this are excluded from the final dataset.
+- `beadnum.cpgs.threshold` = same as `beadnum.samples.threshold` but used to identify poor quality probes in terms of the fraction of samples in which the probe has too few detected beads.
+- `detectionp.cpgs.threshold` = same as `detectionp.cpgs.threshold` but used to identify poor quality probes in terms of the fraction of samples in which the probe is undetected.
 - `sex.outlier.sd` = number of standard deviations to determine whether sample is sex outlier 
 - `snp.concordance.threshold` = concordance threshold to include snps to calculate sample concordance 
 - `sample.genotype.concordance.threshold` = concordance threshold to determine whether sample is outlier
