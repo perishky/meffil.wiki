@@ -7,6 +7,7 @@ The `meffil.qc` function processes your `idat` files and returns a qc.object for
 [Chen et al. (J Allergy Clin Immunol. 2017)](https://www.ncbi.nlm.nih.gov/pubmed/28069425).
   * `"blood idoloptimized"` Recreates cell type reference from bioconductor package [FlowSorted.Blood.EPIC](https://doi.org/doi:10.18129/B9.bioc.FlowSorted.Blood.EPIC) but restricted to the `IDOLOptimizedCpGs450klegacy` CpG sites.
   * `"blood idoloptimized epic"` Recreates cell type reference from bioconductor package [FlowSorted.Blood.EPIC](https://doi.org/doi:10.18129/B9.bioc.FlowSorted.Blood.EPIC).
+* `"blood gse167998"` recreates cell type reference from [Salas et al. (Nature Comms 2022)](https://doi.org/10.1038/s41467-021-27864-7).
 
 * **Cord blood**
   * `"andrews and bakulski cord blood"` Recreates cell type reference from bioconductor package [FlowSorted.CordBlood.450k](https://doi.org/doi:10.18129/B9.bioc.FlowSorted.CordBlood.450k).
