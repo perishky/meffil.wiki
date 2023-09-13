@@ -2,7 +2,7 @@ Meffil has annotations implemented for the 450k and EPIC arrays. The positions a
 
 ```r
 meffil.list.featuresets()
-## [1] "450k"   "common" "epic"
+#[1] "450k"   "common" "epic"   "epic2" 
 
 y<-meffil.get.features("epic")
 head(y)
