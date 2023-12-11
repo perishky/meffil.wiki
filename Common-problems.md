@@ -5,3 +5,5 @@ There is likely a problem with the `openblas` library that can be fixed by reins
 ```r
 BiocManager::install("preprocessCore", configure.args="--disable-threading", force=TRUE)
 ```
+
+*Note that meffil will still be able to use multiple cores to perform multiple processing after this change.*
