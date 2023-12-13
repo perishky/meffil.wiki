@@ -14,7 +14,8 @@ You can check this in your installation beforehand using the following code.
 threading.ok <- function() {
 	require(preprocessCore)
 	y <- matrix(10+rnorm(100),20,5)
-	tryCatch({normalize.quantiles(y); "correct"}, error=function(e) "error") != "error"
+	ret <- tryCatch({normalize.quantiles(y); "correct"}, error=function(e) e$message)
+	!grepl("pthread_create", ret)
 }
 ```
 
