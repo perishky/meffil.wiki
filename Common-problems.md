@@ -7,3 +7,15 @@ BiocManager::install("preprocessCore", configure.args="--disable-threading", for
 ```
 
 *Note that meffil will still be able to use multiple cores to perform multiple processing after this change.*
+
+You can check this in your installation beforehand using the following code.
+
+```r
+threading.ok <- function() {
+	require(preprocessCore)
+	y <- matrix(10+rnorm(100),20,5)
+	tryCatch({normalize.quantiles(y); "correct"}, error=function(e) "error") != "error"
+}
+```
+
+If `threading.ok()` returns TRUE, then you shouldn't have a problem. If it return FALSE, then you'll need to reinstall `preprocessCore` with threading disabled as shown above. 
