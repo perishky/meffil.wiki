@@ -23,7 +23,7 @@ Meffil has been optimised for speed and memory, and instructions on how to do th
 7. [Removing chrX and chrY probes](Removing-chrX-and-chrY-probes)
 8. [Running EWAS](Running-EWAS)
 9. [Extracting CpG annotations](Extracting-CpG-annotations)
-10. [Extracting CpG annotations](Extracting-SNP-annotations)
+10. [Extracting SNP annotations](Extracting-SNP-annotations)
 11. [Extracting detection p-values](Extracting-detection-p-values)
 12. [Extracting methylated and unmethylated intensities](Extracting-methylated-and-unmethylated-intensities)
 13. [Generate normalization report from normalised betas](Generate-normalization-report-from-normalised-betas)
