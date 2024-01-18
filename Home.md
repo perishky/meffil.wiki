@@ -23,12 +23,13 @@ Meffil has been optimised for speed and memory, and instructions on how to do th
 7. [Removing chrX and chrY probes](Removing-chrX-and-chrY-probes)
 8. [Running EWAS](Running-EWAS)
 9. [Extracting CpG annotations](Extracting-CpG-annotations)
-10. [Extracting detection p-values](Extracting-detection-p-values)
-11. [Extracting methylated and unmethylated intensities](Extracting-methylated-and-unmethylated-intensities)
-12. [Generate normalization report from normalised betas](Generate-normalization-report-from-normalised-betas)
-13. [Full pipeline for analysing massive datasets](Full-pipeline-for-analysing-massive-datasets)
-14. [Common problems](Common-problems)
-15. [Citation](Citation)
+10. [Extracting CpG annotations](Extracting-SNP-annotations)
+11. [Extracting detection p-values](Extracting-detection-p-values)
+12. [Extracting methylated and unmethylated intensities](Extracting-methylated-and-unmethylated-intensities)
+13. [Generate normalization report from normalised betas](Generate-normalization-report-from-normalised-betas)
+14. [Full pipeline for analysing massive datasets](Full-pipeline-for-analysing-massive-datasets)
+15. [Common problems](Common-problems)
+16. [Citation](Citation)
 
 In addition, the [tests](https://github.com/perishky/meffil/tree/master/tests) directory has several complete analysis examples applied to publicly available datasets.
 
