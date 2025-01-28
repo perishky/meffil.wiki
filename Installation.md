@@ -36,8 +36,8 @@ In all versions of R, complete the installation as follows:
 ```r
 install.packages("markdown")
 install.packages("knitr")
-install.packages("devtools")
-library(devtools)
+install.packages("remotes")
+library(remotes)
 install_github("perishky/meffil")
 ```
 
