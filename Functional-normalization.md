@@ -49,7 +49,7 @@ pc <- 10
 
 ### Perform functional normalisation
 
-And now perform functional normalization. Bad CpGs due to poor detection scores which we identified in the `qc.summary` are also removed. Please note that the EPIC2 array contains replicate probes for some CpG sites.  By default, meffil.normalize.samples() combines replicate probes by taking the median so that the final normalized methylation matrix has one row per CpG site.  If you prefer to ignore duplication and have one row per probe, then you'd just need to set 'dup.fun' in meffil.normalize.samples() to NULL.
+And now perform functional normalization. Bad CpGs due to poor detection scores which we identified in the `qc.summary` are also removed. Please note that the EPIC2 array contains replicate probes for some CpG sites.  By default, `meffil.normalize.samples()` combines replicate probes by taking the median so that the final normalized methylation matrix has one row per CpG site.  If you prefer to ignore duplication and have one row per probe, then you'd just need to set `dup.fun` in `meffil.normalize.samples()` to `NULL`.
 
 ```r
 norm.objects <- meffil.normalize.quantiles(qc.objects, number.pcs=pc)
